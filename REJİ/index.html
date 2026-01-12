@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sevgiyle Yeşeren Fidanlar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🌿 Sevgiyle Yeşeren Fidanlar</h1>
+        <p>Müzik seçin, siz durdurana kadar çalmaya devam eder.</p>
+
+        <div class="playlist">
+            <button class="music-btn" onclick="playMusic('intro.mp3', 'Giriş Müziği')">🎵 Giriş Müziği (İntro)</button>
+            
+            <button class="music-btn" onclick="playMusic('gormeden-sevmek.mp3', 'Görmeden Sevmek')">Görmeden Sevmek</button>
+            <button class="music-btn" onclick="playMusic('sevgili-okulumuz.mp3', 'Sevgili Okulumuz')">Sevgili Okulumuz</button>
+            <button class="music-btn" onclick="playMusic('canim-ailem.mp3', 'Canım Ailem')">Canım Ailem</button>
+            <button class="music-btn" onclick="playMusic('soz-veriyoruz.mp3', 'Söz Veriyoruz')">Söz Veriyoruz</button>
+            <button class="music-btn" onclick="playMusic('camlica-isabet.mp3', 'Çamlıca İsabet')">Çamlıca İsabet</button>
+        </div>
+
+        <div class="player-controls">
+            <h3 id="now-playing">Müzik Seçilmedi</h3>
+            <audio id="audio-player" loop controls>
+                Tarayıcınız ses öğesini desteklemiyor.
+            </audio>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
